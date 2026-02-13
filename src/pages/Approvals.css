@@ -1,0 +1,69 @@
+.approvals-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.approval-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.approval-card {
+    display: block;
+    background: var(--bg-primary);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    text-decoration: none;
+    transition: all var(--transition-medium);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--glass-shadow);
+}
+
+.approval-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--warning);
+    border-radius: 4px 0 0 4px;
+}
+
+.approval-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow);
+    border-color: var(--accent-primary);
+    background: var(--bg-secondary);
+}
+
+.btn-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--glass-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+}
+
+.btn-icon:hover {
+    transform: scale(1.1);
+}
+
+.btn-approve:hover {
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--success);
+}
+
+.btn-reject:hover {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--danger);
+}
